@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photography Website</title>
+
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background: #101a22;
+            color: #19262b;
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: #f3f7f8;
+            margin-left: 15px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .hero {
+            background: #c7eccc;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .about {
+            background: #b3dfba;
+        }
+
+        .services {
+            background: #beeeca;
+        }
+
+        .service-box {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .service {
+            background: rgb(166, 199, 176);
+            padding: 20px;
+            width: 250px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .contact {
+            background: #b5f1b3;
+        }
+
+        /* Footer */
+        footer {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <h2>My Photography</h2>
+            <div>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>Capturing Moments </h1>
+        <p>Professional photography for every special occasion</p>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>
+            I am a passionate photographer specializing in capturing real emotions,
+            beautiful landscapes, and timeless portraits. With a creative eye and
+            attention to detail, I strive to turn moments into lasting memories.
+        </p>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <h2>Photography Services</h2>
+        <div class="service-box">
+            <div class="service">
+                <h3>Portrait Photography</h3>
+                <p>Professional portraits for individuals, families, and personal branding.</p>
+            </div>
+            <div class="service">
+                <h3>Wedding Photography</h3>
+                <p>Beautifully capturing your special day with creativity and elegance.</p>
+            </div>
+            <div class="service">
+                <h3>Nature & Travel</h3>
+                <p>Stunning landscape and travel photography from around the world.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <p>Email: photography@email.com</p>
+        <p>Phone: +123 456 7890</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>.</p>
+    </footer>
+
+</body>
+</html>
